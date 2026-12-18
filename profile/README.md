@@ -1,4 +1,9 @@
 
+<p align="center">
+  <img src="./SRF_GitHub_Banner.png" alt="SRF Digital Technology" width="100%">
+</p>
+
+
 # SRF Digital Technology
 
 ### Technology. Innovation. Impact.
